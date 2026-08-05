@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project focuses on predicting customer churn for a retail bank using a dataset of customer attributes. The analysis includes data exploration, preprocessing, feature engineering, scaling, and a reproducible split into training and test sets to support model development and evaluation.
+This project focuses on predicting customer churn for a retail bank using a dataset of customer attributes. The analysis includes data exploration, preprocessing, feature engineering, scaling, and a reproducible split into training and test sets to support model development and evaluation
 
 ## Tools and Methodology
 
